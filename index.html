@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mieux se connaître - Formulaire d'intégration</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <h1>Mieux se connaître</h1>
+        
+        <form id="Monformulaire">
+            <!-- Identite -->
+            <div class="form-group">
+                <label for="prenom">Prenom </label>
+                <input type="text" id="prenom" name="prenom" placeholder="Votre prenom">
+                <span class="erreur-message" id="erreur-prenom"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="nom">Nom </label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom">
+                <span class="erreur-message" id="erreur-nom"></span>
+            </div>
+
+            <!-- Contact -->
+            <div class="form-group">
+                <label for="email">Email professionnel </label>
+                <input type="email" id="email" name="email" placeholder="prenom.nom@exemple.com">
+                <span class="erreur-message" id="erreur-email"></span>
+            </div>
+
+            <!-- Domaine technique -->
+            <div class="form-group">
+                <label for="domaine">Domaine de predilection </label>
+                <select id="domaine" name="domaine">
+                    <option value="">Selectionne ton domaine...</option>
+                    <option value="frontend">Front-End</option>
+                    <option value="backend">Back-End</option>
+                    <option value="design">Design/UX</option>
+                    <option value="data">Data</option>
+                </select>
+                <span class="erreur-message" id="erreur-domaine"></span>
+            </div>
+
+            <!-- Rythme de travail (radio) -->
+            <div class="form-group">
+                <label>Tu es plutot... </label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="rythme" value="early"> Matin (Early Bird)
+                    </label>
+                    <label>
+                        <input type="radio" name="rythme" value="night"> Soir (Night Owl)
+                    </label>
+                </div>
+                <span class="erreur-message" id="erreur-rythme"></span>
+            </div>
+
+            <!-- Centres d'interet (checkbox) -->
+            <div class="form-group">
+                <label>Quelles sont tes passions ? (au moins 2) </label>
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox" name="interet" value="veille"> Veille Tech
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interet" value="gaming"> Gaming
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interet" value="sport"> Sport
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interet" value="musique"> Musique
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interet" value="lecture"> Lecture
+                    </label>
+                </div>
+                <span class="erreur-message" id="erreur-interets"></span>
+            </div>
+
+            <!-- Presentation libre -->
+            <div class="form-group">
+                <label for="presentation">Raconte-nous une anecdote drole ou ton ambition dans la tech </label>
+                <textarea id="presentation" name="presentation" rows="4" placeholder="Minimum 25 caracteres, maximum 255..."></textarea>
+                <div class="caractere">
+                    <span id="nombreChar">0</span> / 255 caracteres
+                </div>
+                <span class="erreur-message" id="erreur-presentation"></span>
+            </div>
+
+            <button type="submit" id="submit-btn">Envoyer</button>
+        </form>
+
+        <!-- Conteneur pour la carte de profil (succes) -->
+        <div id="profil-carte" class="profile-card "></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
